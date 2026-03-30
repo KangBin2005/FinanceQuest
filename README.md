@@ -13,7 +13,7 @@ FinanceQuest is a comprehensive financial simulation game built with **Python** 
 ## 🌟 Key Features
 
 ### 🕹️ Core Gameplay
-* **3-Year Simulation:** Navigate 36 months of financial decisions.
+* **2-Year Simulation:** Simulates 24 months of financial decisions, with 3 actions per month
 * **Character Customization:** Choose your social class, education level, and difficulty.
 * **Well-Being Engine:** Balance **Happiness** and **Stress** levels to avoid burnout.
 * **Dynamic Events:** Face market crashes, medical emergencies, and job losses.
